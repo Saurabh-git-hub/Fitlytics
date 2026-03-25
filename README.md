@@ -16,7 +16,7 @@ Fitlytics is a modern, full-stack AI-powered fitness tracker built with React an
 </div>
 
 ---
-## <div align="center"> [🎬 Demo Video](https://drive.google.com/file/d/1dYs58wUx4s99sNs4Bbw5On9qVKMg18Hz/view?usp=sharing)  / [ 🌐 Live Demo](https://sync-docs-web.vercel.app/)
+## <div align="center"> [🎬 Demo Video](https://drive.google.com/file/d/1MqGeNF6TMvcSxobuLZsvhPb-Gk7oGTFq/view?usp=sharing)  / [ 🌐 Live Demo](https://fitlytics-web-app.vercel.app)
 
 ![SyncDocs Home](frontend/public/Fitlytics-Home.png)
 
@@ -64,7 +64,7 @@ Fitlytics is a modern, full-stack AI-powered fitness tracker built with React an
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/your-username/fitlytics.git
+   git clone https://github.com/Saurabh-git-hub/Fitlytics
    cd Fitlytics
    ```
 
@@ -305,12 +305,12 @@ in the Software without restriction.
 
 <div align="center">
 
-### Connect & Support
+### Connect With Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat-square&logo=vercel&logoColor=white)](https://your-portfolio.com)
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=flat-square&logo=github&logoColor=white)](https://github.com/your-username)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/your-handle)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat-square&logo=vercel&logoColor=white)](https://saurabh-s-w-e.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-000?style=flat-square&logo=github&logoColor=white)](https://github.com/Saurabh-git-hub)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saurabhchauhan2000/)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://x.com/saurabh_10_12)
 
 </div>
 
